@@ -14,5 +14,7 @@ In your main Application (App.xaml.cs) implement interface `LCTWorks.Common.WinU
 
 ## Extend TitleBar
 
+## In app notification (InfoBar)
+
 
 
